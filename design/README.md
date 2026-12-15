@@ -1,4 +1,4 @@
-# UI design — screens
+# dripp💦 — UI design screens
 
 Static mockups for the mobile app, rendered to PNG.
 
