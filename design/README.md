@@ -1,5 +1,7 @@
 # dripp💦 — UI design screens
 
+Tagline: **Sensational**
+
 24 static phone screens (390×844) rendered to PNG, plus 7 presentation boards.
 
 - `screens.html` — all screens, one `.phone` block each (`s01`–`s24`)
