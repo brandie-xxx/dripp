@@ -19,8 +19,8 @@
   --online: #3DDC97;
   --trust: #6CB6FF;
   --alert: #FF4D4D;
-  --serif: "Instrument Serif", Georgia, serif;
-  --body: "Inter", "Noto Color Emoji", system-ui, sans-serif;
+  --sar: "Sarina", cursive;
+  --body: "Archivo", "Noto Color Emoji", system-ui, sans-serif;
   --emoji: "Noto Color Emoji", sans-serif;
 }
 
@@ -67,13 +67,36 @@ body { margin: 0; background: #0a0309; font: 13px/1.45 var(--body); color: var(-
 .toggle.on { background: var(--heat); }
 .toggle.on::after { left: 19px; }
 
-/* ---------- type ---------- */
-.serif { font-family: var(--serif); font-weight: 400; letter-spacing: 0; line-height: 1; }
-.serif i, .serif em { font-style: italic; }
-.wordmark { font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1; white-space: nowrap; }
+/* ---------- type: Archivo + Sarina only ---------- */
+.hl { font-family: var(--body); font-weight: 800; line-height: 1.02; letter-spacing: 0; font-stretch: 100%; }
+.sar { font-family: var(--sar); font-weight: 400; font-style: normal; letter-spacing: 0; }
+.wordmark { font-family: var(--sar); font-size: 22px; line-height: 1; white-space: nowrap; }
 .h-sec { font: 600 13px var(--body); color: var(--text); margin: 0; }
 .muted { color: var(--muted); }
 .small { font-size: 11.5px; }
+
+/* ---------- layout helpers ---------- */
+.row { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.row + .row { border-top: 1px solid var(--line); }
+.row .grow { flex: 1; min-width: 0; }
+.row .t { font-weight: 600; }
+.ico { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; background: rgba(255,46,136,.14); flex-shrink: 0; font-size: 15px; }
+.chev { color: var(--muted); font-size: 15px; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; border-radius: 28px 28px 0 0; background: #1A0816; border-top: 1px solid var(--glass-line); padding: 8px 16px 26px; z-index: 8; }
+.sheet .grab { width: 36px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.25); margin: 0 auto 12px; }
+.dim { position: absolute; inset: 0; background: rgba(10,3,9,.62); z-index: 7; }
+.field { height: 42px; border-radius: 14px; background: var(--s1); border: 1px solid var(--line); display: flex; align-items: center; padding: 0 12px; gap: 8px; }
+.field.focus { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(255,46,136,.18); }
+.lbl { font: 600 12px var(--body); color: var(--muted); margin: 0 0 6px; display: block; }
+.steps { display: flex; gap: 4px; }
+.steps span { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.14); }
+.steps span.on { background: var(--heat); }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 4px 14px 0; gap: 8px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.key { height: 46px; border-radius: 14px; display: grid; place-items: center; font: 600 20px var(--body); background: rgba(255,255,255,.06); }
+.slider { height: 4px; border-radius: 2px; background: rgba(255,255,255,.14); position: relative; margin: 14px 4px 8px; }
+.slider .fill { position: absolute; top: 0; bottom: 0; border-radius: 2px; background: var(--heat); }
+.slider .knob { position: absolute; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
 
 /* ---------- nav ---------- */
 .tabbar { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); height: 52px; padding: 6px; border-radius: 26px; display: flex; gap: 4px; z-index: 6; }
