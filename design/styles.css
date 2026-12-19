@@ -116,3 +116,5 @@ svg.i.lg { width: 22px; height: 22px; }
 .device img { display: block; width: 390px; height: 844px; border-radius: 49px; }
 .device::after { content: ""; position: absolute; top: 22px; left: 50%; transform: translateX(-50%); width: 110px; height: 32px; border-radius: 18px; background: #000; }
 .device.lift { transform: translateY(-36px); }
+/* Sarina swashes overflow the glyph box; give background-clip room to paint them without shifting layout */
+.sar.grad-text, .wordmark.grad-text { padding: .22em .3em; margin: -.22em -.3em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
