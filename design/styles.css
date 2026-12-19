@@ -90,7 +90,13 @@ body { margin: 0; background: #0a0309; font: 13px/1.45 var(--body); color: var(-
 .lbl { font: 600 12px var(--body); color: var(--muted); margin: 0 0 6px; display: block; }
 .steps { display: flex; gap: 4px; }
 .steps span { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.14); }
-.steps span.on { background: var(--heat); }
+/* one continuous gradient across all five steps: each lit segment shows its own slice */
+.steps span.on { background: var(--heat); background-size: 500% 100%; }
+.steps span:nth-child(1) { background-position: 0% 0; }
+.steps span:nth-child(2) { background-position: 25% 0; }
+.steps span:nth-child(3) { background-position: 50% 0; }
+.steps span:nth-child(4) { background-position: 75% 0; }
+.steps span:nth-child(5) { background-position: 100% 0; }
 .top { display: flex; align-items: center; justify-content: space-between; padding: 4px 14px 0; gap: 8px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .key { height: 46px; border-radius: 14px; display: grid; place-items: center; font: 600 20px var(--body); background: rgba(255,255,255,.06); }
@@ -118,3 +124,6 @@ svg.i.lg { width: 22px; height: 22px; }
 .device.lift { transform: translateY(-36px); }
 /* Sarina swashes overflow the glyph box; give background-clip room to paint them without shifting layout */
 .sar.grad-text, .wordmark.grad-text { padding: .22em .3em; margin: -.22em -.3em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* inside a headline, keep the normal word space before the script accent */
+.hl .sar.grad-text { margin-left: -.04em; }
+.hl .sar.grad-text.lead { margin-left: -.3em; }
