@@ -1106,6 +1106,444 @@
   <div data-tabs="tonight"></div>
 </div>
 
+<!-- ================= s37 Conversation: plan + voice + live location ================= -->
+<div class="phone" id="s37">
+  <div class="bg" style="background-image:url(img/rumbi.jpg); filter: blur(34px) saturate(1.4) brightness(.32); transform: scale(1.3)"></div>
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div style="display:flex; align-items:center; gap: 6px; padding: 4px 12px 0">
+    <div class="glass circle"><svg class="i"><use href="#back"/></svg></div>
+    <div class="glass" style="flex:1; display:flex; align-items:center; gap: 8px; padding: 3px 12px 3px 3px; border-radius: 20px; height: 40px">
+      <div class="avatar" style="width:32px;height:32px;background-image:url(img/rumbi.jpg)"></div>
+      <div style="line-height:1.25"><div style="font: 600 13px var(--body)">Rumbi <span style="font-weight: 400; color: var(--peach)">31</span></div><div class="small" style="color: var(--online)">Online · 1.2 km</div></div>
+    </div>
+    <div class="glass circle"><svg class="i"><use href="#shield"/></svg></div>
+    <div class="glass circle"><svg class="i"><use href="#more"/></svg></div>
+  </div>
+  <div style="position:absolute; left: 12px; right: 12px; top: 98px; bottom: 84px; display:flex; flex-direction:column; justify-content:flex-end; gap: 6px">
+    <div class="glass" style="align-self:flex-start; max-width: 76%; padding: 8px 12px; border-radius: 18px 18px 18px 6px">Drinks at The Rooftop first? I'll be in red <span class="e">💋</span></div>
+    <div class="glass" style="align-self:flex-start; width: 220px; padding: 8px 10px; border-radius: 18px 18px 18px 6px; display:flex; align-items:center; gap: 8px">
+      <div class="circle heat" style="width: 30px; height: 30px"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#fff"/></svg></div>
+      <div style="flex:1; display:flex; align-items:center; gap: 2px; height: 22px">
+        <i style="width:3px;height:8px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:14px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:20px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:12px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:18px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:9px;border-radius:2px;background:#FF7DB4"></i><i style="width:3px;height:16px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:22px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:10px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:15px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:7px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:13px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:19px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:8px;border-radius:2px;background:rgba(255,255,255,.35)"></i><i style="width:3px;height:12px;border-radius:2px;background:rgba(255,255,255,.35)"></i>
+      </div>
+      <span class="small muted">0:09</span>
+    </div>
+    <!-- plan card -->
+    <div style="align-self:flex-end; width: 250px; border-radius: 20px; overflow:hidden; border: 1px solid rgba(255,46,136,.45); background: #24091F">
+      <div style="height: 86px; background: url(img/bar.jpg) center/cover; position: relative"><span class="pill sm on" style="position:absolute; top: 8px; left: 8px"><span class="e">📍</span>Plan</span></div>
+      <div style="padding: 9px 12px">
+        <div style="font-weight: 700">The Rooftop · tonight 21:00</div>
+        <div class="muted small">Borrowdale · 0.6 km from you</div>
+        <div style="display:flex; align-items:center; gap: 6px; margin-top: 8px"><span class="pill sm" style="background: rgba(61,220,151,.16); color: var(--online)"><svg class="i sm"><use href="#check"/></svg>Rumbi's in</span><span class="pill sm" style="background: rgba(108,182,255,.16); color: var(--trust)"><svg class="i sm"><use href="#shieldok"/></svg>Sam knows</span></div>
+      </div>
+    </div>
+    <!-- live location -->
+    <div class="glass" style="align-self:flex-start; width: 230px; padding: 9px 12px; border-radius: 18px 18px 18px 6px; display:flex; gap: 10px; align-items:center">
+      <div style="width: 30px; height: 30px; border-radius: 50%; background: rgba(61,220,151,.18); display:grid; place-items:center"><span class="dot" style="width: 10px; height: 10px; box-shadow: 0 0 0 4px rgba(61,220,151,.25)"></span></div>
+      <div style="flex:1"><div style="font-weight: 600">Live location</div><div class="muted small">On my way · 58 min left</div></div>
+    </div>
+    <div class="glass" style="align-self:flex-start; padding: 9px 14px; border-radius: 18px 18px 18px 6px; display:flex; gap: 4px">
+      <i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.8)"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.3)"></i>
+    </div>
+  </div>
+  <div style="position:absolute; left: 12px; right: 12px; bottom: 24px; display:flex; gap: 6px; align-items:center">
+    <div class="glass circle md"><svg class="i"><use href="#plus"/></svg></div>
+    <div class="glass field" style="flex:1; border-radius: 22px; height: 44px"><span class="muted">Message Rumbi…</span></div>
+    <div class="circle md heat"><svg class="i" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s38 Plan a meet-up sheet ================= -->
+<div class="phone" id="s38">
+  <div class="bg" style="background-image:url(img/rumbi.jpg); filter: blur(34px) saturate(1.4) brightness(.32); transform: scale(1.3)"></div>
+  <div data-status></div>
+  <div class="dim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div style="display:flex; justify-content:space-between; align-items:center"><div class="hl" style="font-size: 17px">Plan a meet-up <span class="e" style="font-size: 15px">🍸</span></div><span class="muted">Cancel</span></div>
+    <div class="muted small" style="margin-top: 3px">Pick somewhere public for the first hello.</div>
+    <div class="lbl" style="margin-top: 14px">Where</div>
+    <div class="card" style="padding: 2px 0; border-radius: 18px">
+      <div class="row" style="padding: 8px 12px"><div style="width: 40px; height: 40px; border-radius: 12px; background: url(img/bar.jpg) center/cover"></div><div class="grow"><div class="t">The Rooftop</div><div class="muted small">Borrowdale · 0.6 km · 9 live here</div></div><span class="heat" style="width:20px;height:20px;border-radius:50%;display:grid;place-items:center"><svg class="i sm" style="width:12px;height:12px"><use href="#check"/></svg></span></div>
+      <div class="row" style="padding: 8px 12px"><div style="width: 40px; height: 40px; border-radius: 12px; background: url(img/club.jpg) center/cover"></div><div class="grow"><div class="t">Hideout Bar</div><div class="muted small">Avondale · 1.4 km · 12 live here</div></div><span style="width:20px;height:20px;border-radius:50%;border: 1.5px solid rgba(255,255,255,.3)"></span></div>
+      <div class="row" style="padding: 8px 12px"><div class="ico" style="width: 40px; height: 40px; border-radius: 12px"><svg class="i"><use href="#search"/></svg></div><div class="grow t">Search a place</div><span class="chev">›</span></div>
+    </div>
+    <div class="lbl" style="margin-top: 14px">When</div>
+    <div class="chips"><span class="pill glass">Now</span><span class="pill on">21:00</span><span class="pill glass">22:00</span><span class="pill glass">23:00</span><span class="pill glass">Pick a time</span></div>
+    <div class="card" style="padding: 2px 0; margin-top: 14px; border-radius: 18px">
+      <div class="row" style="padding: 9px 12px"><span class="e" style="font-size: 17px">🫂</span><div class="grow"><div class="t">Tell Sam the plan</div><div class="muted small">Where, when and who. Nothing else.</div></div><span class="toggle on"></span></div>
+      <div class="row" style="padding: 9px 12px"><span class="e" style="font-size: 17px">📍</span><div class="grow"><div class="t">Share live location for an hour</div></div><span class="toggle"></span></div>
+    </div>
+    <div class="btn heat" style="margin-top: 14px">Send plan to Rumbi</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s39 Venue ================= -->
+<div class="phone" id="s39">
+  <div class="bg" style="background-image:url(img/club.jpg); height: 330px; bottom: auto"></div>
+  <div class="shade" style="background: linear-gradient(180deg, rgba(18,6,16,.5) 0%, transparent 18%, transparent 24%, rgba(18,6,16,.6) 32%, #120610 40%)"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="glass circle"><svg class="i"><use href="#more"/></svg></div></div>
+  <div style="position:absolute; left: 16px; right: 16px; top: 236px">
+    <span class="glass pill sm"><span class="e">🔥</span>Hot tonight</span>
+    <div class="hl" style="font-size: 21px; margin-top: 8px">Hideout Bar</div>
+    <div class="muted small" style="margin-top: 3px">Avondale · 1.4 km · open till 02:00</div>
+    <div class="chips" style="margin-top: 10px"><span class="pill sm soft"><span class="e">🍸</span>Cocktails</span><span class="pill sm soft"><span class="e">💃</span>Dance floor</span><span class="pill sm soft"><span class="e">🏳️‍🌈</span>Queer friendly</span></div>
+    <div class="card" style="margin-top: 14px; padding: 12px; display:flex; align-items:center; gap: 10px; border-radius: 18px">
+      <div style="display:flex"><div class="avatar" style="width:30px;height:30px;background-image:url(img/ivy.jpg); border: 2px solid var(--s1)"></div><div class="avatar" style="width:30px;height:30px;margin-left:-9px;background-image:url(img/jordan.jpg); border: 2px solid var(--s1)"></div><div class="avatar" style="width:30px;height:30px;margin-left:-9px;background-image:url(img/mia.jpg); border: 2px solid var(--s1)"></div></div>
+      <div style="flex:1"><b>12 people</b> live here right now<div class="muted small">4 are into what you're into</div></div>
+    </div>
+    <div class="h-sec" style="margin-top: 14px">Out here tonight</div>
+    <div style="display:flex; flex-direction:column; gap: 2px; margin: 6px -8px 0">
+      <div style="display:flex; gap: 10px; align-items:center; padding: 7px 8px"><div class="avatar" style="width:42px;height:42px;background-image:url(img/ivy.jpg)"></div><div style="flex:1"><b>Ivy</b> <span style="color: var(--peach)">28</span><div class="muted small">"Bar stool by the window, come say hi" · 14m</div></div><span class="circle glass e" style="font-size: 16px">🍑</span></div>
+      <div style="display:flex; gap: 10px; align-items:center; padding: 7px 8px"><div class="avatar" style="width:42px;height:42px;background-image:url(img/jordan.jpg)"></div><div style="flex:1"><b>Jordan</b> <span style="color: var(--peach)">32</span><div class="muted small">"Alone, bored, rescue me" · 30m</div></div><span class="circle glass e" style="font-size: 16px">🍑</span></div>
+      <div style="display:flex; gap: 10px; align-items:center; padding: 7px 8px"><div class="avatar" style="width:42px;height:42px;background-image:url(img/mia.jpg)"></div><div style="flex:1"><b>Mia</b> <span style="color: var(--peach)">25</span><div class="muted small">"Dance floor. Find me." · 1h</div></div><span class="circle glass e" style="font-size: 16px">🍑</span></div>
+    </div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 30px"><div class="btn heat"><span class="e">🔥</span>I'm here, go live</div></div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s40 Unmatch dialog ================= -->
+<div class="phone" id="s40">
+  <div class="bg" style="background-image:url(img/kai.jpg); filter: blur(34px) saturate(1.4) brightness(.32); transform: scale(1.3)"></div>
+  <div data-status></div>
+  <div class="dim" style="background: rgba(10,3,9,.55)"></div>
+  <div style="position:absolute; left: 28px; right: 28px; top: 240px; z-index: 9; border-radius: 26px; background: #1E0A1A; border: 1px solid var(--glass-line); padding: 22px 18px 14px; text-align:center">
+    <div class="avatar" style="width: 58px; height: 58px; margin: 0 auto; background-image:url(img/kai.jpg)"></div>
+    <div class="hl" style="font-size: 17px; margin-top: 12px">Unmatch Kai?</div>
+    <div class="muted" style="margin-top: 6px">Your chat and any photos you sent disappear for both of you. Kai won't be told why.</div>
+    <div style="display:flex; flex-direction:column; gap: 8px; margin-top: 16px">
+      <div class="btn" style="background: var(--alert); height: 42px">Unmatch</div>
+      <div class="btn glass" style="height: 42px">Unmatch and report</div>
+      <div class="muted" style="padding-top: 4px">Keep chatting</div>
+    </div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s41 Viewed you ================= -->
+<div class="phone" id="s41">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Viewed you <span style="font-weight: 400; color: var(--peach)">14</span></div><span class="pill sm soft">dripp+</span></div>
+  <div style="margin: 14px 16px 0; padding: 3px; border-radius: 16px; background: var(--s1); display:flex">
+    <span style="flex:1; text-align:center; padding: 6px; border-radius: 13px; background: var(--heat); font-weight: 600">Tonight</span><span class="muted" style="flex:1; text-align:center; padding: 6px">This week</span><span class="muted" style="flex:1; text-align:center; padding: 6px">All</span>
+  </div>
+  <div style="padding: 10px 8px 0">
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px; border-radius: 16px; background: rgba(255,46,136,.10)">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/leah.jpg)"></div>
+      <div style="flex:1"><b>Leah</b> <span style="color: var(--peach)">30</span><div class="small" style="color:#FF7DB4">Looked 3 times tonight <span class="e">👀</span></div></div>
+      <span class="circle heat e" style="font-size: 16px">🍑</span>
+    </div>
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/mia.jpg)"></div>
+      <div style="flex:1"><b>Mia</b> <span style="color: var(--peach)">25</span><div class="muted small">3.0 km · 20m ago</div></div>
+      <span class="circle glass e" style="font-size: 16px">🍑</span>
+    </div>
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/dani.jpg)"></div>
+      <div style="flex:1"><b>Dani</b> <span style="color: var(--peach)">24</span><div class="muted small">4.1 km · 42m ago · sent you a <span class="e">💋</span></div></div>
+      <span class="circle glass e" style="font-size: 16px">🍑</span>
+    </div>
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/nyasha.jpg)"></div>
+      <div style="flex:1"><b>Nyasha</b> <span style="color: var(--peach)">29</span><div class="muted small">1.9 km · 1h ago</div></div>
+      <span class="circle glass e" style="font-size: 16px">🍑</span>
+    </div>
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/jordan.jpg)"></div>
+      <div style="flex:1"><b>Jordan</b> <span style="color: var(--peach)">32</span><div class="muted small">2.3 km · 2h ago</div></div>
+      <span class="circle glass e" style="font-size: 16px">🍑</span>
+    </div>
+    <div style="display:flex; gap: 10px; align-items:center; padding: 8px">
+      <div class="avatar" style="width:46px;height:46px;background-image:url(img/tino.jpg)"></div>
+      <div style="flex:1"><b>Tino</b> <span style="color: var(--peach)">27</span><div class="muted small">5.2 km · 3h ago</div></div>
+      <span class="circle glass e" style="font-size: 16px">🍑</span>
+    </div>
+  </div>
+  <div class="card" style="margin: 8px 12px 0; padding: 10px 12px; display:flex; gap: 10px; align-items:center; border-radius: 16px"><span class="e" style="font-size: 17px">🕶️</span><div style="flex:1" class="small">You're browsing invisibly. They won't see you looked back.</div><span class="toggle on"></span></div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s42 Boost active ================= -->
+<div class="phone" id="s42" style="background: radial-gradient(90% 55% at 50% 30%, #5c0a45 0%, #24082a 60%, #120610 100%)">
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#x"/></svg></div><span class="pill sm on"><span class="e">🚀</span>Boost on</span><span style="width: 36px"></span></div>
+  <div style="display:flex; justify-content:center; margin-top: 36px">
+    <div style="width: 180px; height: 180px; border-radius: 50%; background: conic-gradient(#FF2E88 0 70%, #9B3CF5 70% 70.5%, rgba(255,255,255,.12) 70.5% 100%); display:grid; place-items:center">
+      <div style="width: 164px; height: 164px; border-radius: 50%; background: #2a0a30; display:grid; place-items:center; position: relative">
+        <div class="avatar" style="width: 150px; height: 150px; background-image:url(img/noah.jpg); opacity: .9"></div>
+        <span class="glass pill" style="position:absolute; bottom: -12px; font-weight: 600">42 min left</span>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center; padding: 30px 28px 0">
+    <div class="hl" style="font-size: 21px">You're at the top of <span class="sar grad-text" style="font-size: 24px">Hot now</span></div>
+    <div class="muted" style="margin-top: 6px">Everyone within 10 km sees you first for the next hour.</div>
+  </div>
+  <div style="display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; padding: 18px 16px 0">
+    <div class="card" style="padding: 10px; text-align:center"><div class="hl" style="font-size: 15px">3.4×</div><div class="muted small">Views</div></div>
+    <div class="card" style="padding: 10px; text-align:center"><div class="hl" style="font-size: 15px">9</div><div class="muted small">New <span class="e">🍑</span></div></div>
+    <div class="card" style="padding: 10px; text-align:center"><div class="hl" style="font-size: 15px">2</div><div class="muted small">Mutuals</div></div>
+  </div>
+  <div class="card" style="margin: 10px 16px 0; padding: 10px 12px; display:flex; align-items:center; gap: 10px; border-radius: 18px">
+    <div style="display:flex"><div class="avatar" style="width:28px;height:28px;background-image:url(img/leah.jpg); border: 2px solid var(--s1)"></div><div class="avatar" style="width:28px;height:28px;margin-left:-9px;background-image:url(img/ella.jpg); border: 2px solid var(--s1)"></div><div class="avatar" style="width:28px;height:28px;margin-left:-9px;background-image:url(img/ivy.jpg); border: 2px solid var(--s1)"></div></div>
+    <div style="flex:1" class="small"><b>Leah, Ella</b> and 7 others peached you during this boost</div><span class="chev">›</span>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px; display:flex; flex-direction:column; gap: 10px">
+    <div class="btn heat">See who peached you</div>
+    <div class="muted small" style="text-align:center">Boost again later · 2 left this month</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s43 Welcome to dripp+ ================= -->
+<div class="phone" id="s43">
+  <div class="bg" style="background-image:url(img/confetti.jpg)"></div>
+  <div class="shade" style="background: linear-gradient(160deg, #E0105F, #7C2DF0); mix-blend-mode: color; opacity: .8"></div>
+  <div class="shade" style="background: linear-gradient(180deg, rgba(18,6,16,.2) 0%, rgba(18,6,16,.55) 40%, #120610 70%)"></div>
+  <div data-status></div>
+  <div style="text-align:center; padding: 150px 28px 0">
+    <div class="e" style="font-size: 36px">🎉</div>
+    <div style="margin-top: 10px"><span class="sar" style="font-size: 30px; line-height: 1.3">dripp</span><span class="hl" style="font-size: 24px">+</span></div>
+    <div class="hl" style="font-size: 21px; margin-top: 6px">You're in. All of it's unlocked.</div>
+  </div>
+  <div class="card" style="margin: 22px 16px 0; padding: 2px 0">
+    <div class="row"><span class="heat" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center"><svg class="i sm"><use href="#check"/></svg></span><div class="grow">See who sent you a <span class="e">🍑</span></div></div>
+    <div class="row"><span class="heat" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center"><svg class="i sm"><use href="#check"/></svg></span><div class="grow">Unlimited peaches and messages</div></div>
+    <div class="row"><span class="heat" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center"><svg class="i sm"><use href="#check"/></svg></span><div class="grow">Browse invisibly</div></div>
+    <div class="row"><span class="heat" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center"><svg class="i sm"><use href="#check"/></svg></span><div class="grow">1 free boost every week</div></div>
+    <div class="row"><span class="heat" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center"><svg class="i sm"><use href="#check"/></svg></span><div class="grow">Travel mode</div></div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px; display:flex; flex-direction:column; gap: 10px">
+    <div class="btn heat">See who likes you</div>
+    <div class="muted small" style="text-align:center">Renews 22 Jan · billed discreetly as "DRP Services"</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s44 Travel mode ================= -->
+<div class="phone" id="s44">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Travel mode <span class="e" style="font-size: 15px">✈️</span></div><span style="width:36px"></span></div>
+  <div class="muted" style="padding: 10px 16px 0; text-align:center">Show up in a city before you land. Line things up for when you arrive.</div>
+  <div class="field" style="margin: 14px 16px 0"><svg class="i" style="color: var(--muted)"><use href="#search"/></svg><span class="muted">Search a city</span></div>
+  <div class="card" style="margin: 12px 16px 0; padding: 2px 0">
+    <div class="row"><div class="ico"><svg class="i"><use href="#locate"/></svg></div><div class="grow"><div class="t">Harare</div><div class="muted small">You're here · 2,418 out tonight</div></div><span class="pill sm glass">Current</span></div>
+  </div>
+  <div class="h-sec" style="padding: 14px 16px 6px">Popular right now</div>
+  <div style="display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; padding: 0 16px">
+    <div style="height: 110px; border-radius: 18px; background: url(img/concert.jpg) center/cover; position: relative; overflow:hidden; box-shadow: 0 0 0 2px var(--pink)"><div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(18,6,16,.9))"></div><div style="position:absolute; left: 10px; bottom: 8px"><b>Cape Town</b><div class="small muted">4.2k out tonight</div></div><span class="heat" style="position:absolute; top: 8px; right: 8px; width:20px;height:20px;border-radius:50%;display:grid;place-items:center"><svg class="i sm" style="width:12px;height:12px"><use href="#check"/></svg></span></div>
+    <div style="height: 110px; border-radius: 18px; background: url(img/club.jpg) center/cover; position: relative; overflow:hidden"><div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(18,6,16,.9))"></div><div style="position:absolute; left: 10px; bottom: 8px"><b>Johannesburg</b><div class="small muted">6.8k out tonight</div></div></div>
+    <div style="height: 110px; border-radius: 18px; background: url(img/bar.jpg) center/cover; position: relative; overflow:hidden"><div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(18,6,16,.9))"></div><div style="position:absolute; left: 10px; bottom: 8px"><b>Lusaka</b><div class="small muted">1.1k out tonight</div></div></div>
+    <div style="height: 110px; border-radius: 18px; background: url(img/confetti.jpg) center/cover; position: relative; overflow:hidden"><div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(18,6,16,.9))"></div><div style="position:absolute; left: 10px; bottom: 8px"><b>Victoria Falls</b><div class="small muted">380 out tonight</div></div></div>
+  </div>
+  <div class="lbl" style="padding: 14px 16px 0">I'll be there</div>
+  <div class="chips" style="padding: 0 16px"><span class="pill glass">This weekend</span><span class="pill on">26 – 29 Dec</span><span class="pill glass">Pick dates</span></div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 30px"><div class="btn heat">Go to Cape Town</div></div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s45 Looking for sheet ================= -->
+<div class="phone" id="s45">
+  <div class="heatglow"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Edit profile</div><span style="width:36px"></span></div>
+  <div class="dim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div style="display:flex; justify-content:space-between; align-items:center"><div class="hl" style="font-size: 17px">Looking for</div><span class="muted">3 of 5</span></div>
+    <div class="muted small" style="margin-top: 3px">People who want the same see you first.</div>
+    <div style="display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-top: 14px">
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px; border-color: rgba(255,46,136,.55); background: rgba(255,46,136,.12)"><span class="e" style="font-size: 18px">🔥</span><div class="grow"><div class="t">Tonight</div><div class="muted small">Free right now</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px; border-color: rgba(255,46,136,.55); background: rgba(255,46,136,.12)"><span class="e" style="font-size: 18px">🍑</span><div class="grow"><div class="t">Casual</div><div class="muted small">No strings</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 18px">💦</span><div class="grow"><div class="t">FWB</div><div class="muted small">Again and again</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px; border-color: rgba(255,46,136,.55); background: rgba(255,46,136,.12)"><span class="e" style="font-size: 18px">😈</span><div class="grow"><div class="t">Adventurous</div><div class="muted small">Open to more</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 18px">🍸</span><div class="grow"><div class="t">Drinks first</div><div class="muted small">Vibe check</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 18px">💬</span><div class="grow"><div class="t">Sexting</div><div class="muted small">Chat only</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 18px">👩‍❤️‍👨</span><div class="grow"><div class="t">Couples</div><div class="muted small">Joining or seeking</div></div></div>
+      <div class="row card" style="border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 18px">🏠</span><div class="grow"><div class="t">Can host</div><div class="muted small">My place</div></div></div>
+    </div>
+    <div class="row card" style="margin-top: 12px; border-radius: 16px; padding: 10px 12px"><span class="e" style="font-size: 17px">👁️</span><div class="grow"><div class="t">Show on my profile</div><div class="muted small">Off: still used for matching, just not shown</div></div><span class="toggle on"></span></div>
+    <div class="btn heat" style="margin-top: 14px">Save</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s46 Prompt picker ================= -->
+<div class="phone" id="s46">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Pick a prompt</div><span style="width:36px"></span></div>
+  <div style="display:flex; gap: 6px; padding: 14px 16px 0"><span class="pill on"><span class="e">😈</span>Flirty</span><span class="pill glass"><span class="e">📜</span>Ground rules</span><span class="pill glass"><span class="e">🎲</span>Fun</span><span class="pill glass"><span class="e">🌙</span>Tonight</span></div>
+  <div style="margin: 14px 16px 0; border-radius: 20px; padding: 2px; background: var(--heat)">
+    <div style="border-radius: 18px; background: #24091F; padding: 12px 14px">
+      <div class="small" style="color:#FF7DB4; font-weight: 600">The quickest way to my heart is…</div>
+      <div style="margin-top: 6px">A cold drink, a warm hand and no rush <span class="e">🍸🔥</span><span style="display:inline-block; width: 2px; height: 15px; background: var(--pink); vertical-align: -3px; margin-left: 2px"></span></div>
+      <div class="muted small" style="text-align:right; margin-top: 8px">38 / 120</div>
+    </div>
+  </div>
+  <div class="card" style="margin: 12px 16px 0; padding: 2px 0">
+    <div class="row" style="padding: 12px 14px"><div class="grow">You'll know I'm into you when…</div><span class="chev">›</span></div>
+    <div class="row" style="padding: 12px 14px"><div class="grow">My most irrational turn-on is…</div><span class="chev">›</span></div>
+    <div class="row" style="padding: 12px 14px"><div class="grow">Tonight I'm looking for…</div><span class="chev">›</span></div>
+    <div class="row" style="padding: 12px 14px"><div class="grow">Don't message me if…</div><span class="chev">›</span></div>
+    <div class="row" style="padding: 12px 14px"><div class="grow">Best first move on me…</div><span class="chev">›</span></div>
+    <div class="row" style="padding: 12px 14px"><div class="grow">I'll fall for you if…</div><span class="chev">›</span></div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 30px"><div class="btn heat">Add to profile</div></div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s47 Link partner (couples) ================= -->
+<div class="phone" id="s47">
+  <div class="heatglow"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><span style="width:36px"></span></div>
+  <div style="display:flex; justify-content:center; align-items:center; margin-top: 40px">
+    <div style="width: 92px; height: 92px; border-radius: 50%; padding: 3px; background: var(--heat)"><div class="avatar" style="width: 86px; height: 86px; background-image:url(img/noah.jpg); border: 3px solid var(--bg)"></div></div>
+    <div class="circle heat" style="margin: 0 -10px; z-index: 2; border: 3px solid var(--bg)"><span class="e" style="font-size: 15px">💞</span></div>
+    <div style="width: 92px; height: 92px; border-radius: 50%; border: 2px dashed rgba(255,170,210,.35); display:grid; place-items:center; color: var(--muted)"><svg class="i lg"><use href="#plus"/></svg></div>
+  </div>
+  <div style="text-align:center; padding: 22px 28px 0">
+    <div class="hl" style="font-size: 21px">Better as a <span class="sar grad-text" style="font-size: 24px">pair</span></div>
+    <div class="muted" style="margin-top: 6px">Link your partner to show up as a couple. You share one profile, and both of you see every chat.</div>
+  </div>
+  <div style="margin: 20px 16px 0">
+    <div class="lbl">Your invite code</div>
+    <div class="field" style="justify-content:space-between; height: 48px"><b style="font-size: 15px">DRP-7Q4K</b><span class="pill sm soft">Copy</span></div>
+  </div>
+  <div class="card" style="margin: 12px 16px 0; padding: 2px 0">
+    <div class="row"><span class="e" style="font-size: 17px">✅</span><div class="grow small">Both of you approve the link. Either can unlink any time.</div></div>
+    <div class="row"><span class="e" style="font-size: 17px">👀</span><div class="grow small">Chats are shared. No one-on-one side conversations.</div></div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px; display:flex; flex-direction:column; gap: 10px">
+    <div class="btn heat">Send invite link</div>
+    <div class="btn glass">I have a code</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s48 Photo not approved ================= -->
+<div class="phone" id="s48">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#x"/></svg></div><span style="width:36px"></span></div>
+  <div style="display:flex; justify-content:center; margin-top: 40px">
+    <div style="width: 170px; height: 220px; border-radius: 24px; overflow:hidden; position: relative; transform: rotate(-3deg); box-shadow: 0 20px 50px rgba(0,0,0,.5)">
+      <div style="position:absolute; inset: -20px; background: url(img/alex.jpg) center/cover; filter: blur(14px) saturate(1.3)"></div>
+      <div style="position:absolute; inset: 0; display:grid; place-items:center"><div class="glass circle md"><svg class="i"><use href="#lock"/></svg></div></div>
+    </div>
+  </div>
+  <div style="text-align:center; padding: 26px 28px 0">
+    <div class="hl" style="font-size: 21px">Keep this one private <span class="e" style="font-size: 18px">😏</span></div>
+    <div class="muted" style="margin-top: 6px">Public photos can't show nudity. Keep it for people you unlock instead.</div>
+  </div>
+  <div class="card" style="margin: 18px 16px 0; padding: 2px 0">
+    <div class="row"><span class="e" style="font-size: 17px">✅</span><div class="grow small">Face, body, outfit, vibe: all fine on your profile</div></div>
+    <div class="row"><span class="e" style="font-size: 17px">🔒</span><div class="grow small">Nudes and explicit pics: private album or view-once only</div></div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px; display:flex; flex-direction:column; gap: 10px">
+    <div class="btn heat"><span class="e">🔒</span>Move to private album</div>
+    <div class="btn glass">Choose another photo</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s49 Trusted contacts ================= -->
+<div class="phone" id="s49">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Trusted contacts</div><span style="width:36px"></span></div>
+  <div style="display:flex; gap: 12px; align-items:center; margin: 16px 16px 0; padding: 12px; border-radius: 18px; background: rgba(108,182,255,.10); border: 1px solid rgba(108,182,255,.25)">
+    <div class="circle" style="background: rgba(108,182,255,.18); color: var(--trust)"><svg class="i"><use href="#shieldok"/></svg></div>
+    <div class="small" style="flex:1">They only hear from dripp when you share a plan or press emergency. They never see your profile or chats.</div>
+  </div>
+  <div class="card" style="margin: 12px 16px 0; padding: 2px 0">
+    <div class="row"><div class="avatar" style="width:38px;height:38px;background-image:url(img/sam.jpg)"></div><div class="grow"><div class="t">Sam</div><div class="muted small">+263 71 ••• 2201 · gets plans and alerts</div></div><span class="chev">›</span></div>
+    <div class="row"><div class="avatar" style="width:38px;height:38px;background-image:url(img/tino.jpg)"></div><div class="grow"><div class="t">Tino</div><div class="muted small">+263 77 ••• 8840 · alerts only</div></div><span class="chev">›</span></div>
+    <div class="row"><div class="ico" style="width:38px;height:38px;border-radius:50%"><svg class="i"><use href="#plus"/></svg></div><div class="grow t" style="color:#FF7DB4">Add from contacts</div></div>
+  </div>
+  <div class="h-sec" style="padding: 16px 16px 6px">What they get</div>
+  <div class="card" style="margin: 0 16px; padding: 2px 0">
+    <div class="row"><span class="e" style="font-size: 17px">📍</span><div class="grow"><div class="t">Meet-up plans</div><div class="muted small">Where, when and a first name</div></div><span class="toggle on"></span></div>
+    <div class="row"><span class="e" style="font-size: 17px">🚨</span><div class="grow"><div class="t">Emergency alerts</div><div class="muted small">Live location until you're safe</div></div><span class="toggle on"></span></div>
+    <div class="row"><span class="e" style="font-size: 17px">📸</span><div class="grow"><div class="t">Their profile photo</div><div class="muted small">Who you're meeting, so they know the face</div></div><span class="toggle"></span></div>
+  </div>
+  <div class="muted small" style="text-align:center; padding: 14px 32px 0">Messages come from a plain number with no app name.</div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s50 Blocked people ================= -->
+<div class="phone" id="s50">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><div class="hl" style="font-size: 17px">Blocked <span style="font-weight: 400; color: var(--peach)">4</span></div><span style="width:36px"></span></div>
+  <div class="card" style="margin: 16px 16px 0; padding: 2px 0">
+    <div class="row"><span class="e" style="font-size: 17px">📇</span><div class="grow"><div class="t">Hide me from my contacts</div><div class="muted small">People saved in your phone won't see you, and you won't see them</div></div><span class="toggle on"></span></div>
+  </div>
+  <div class="field" style="margin: 12px 16px 0"><svg class="i" style="color: var(--muted)"><use href="#search"/></svg><span class="muted">Search blocked</span></div>
+  <div class="card" style="margin: 12px 16px 0; padding: 2px 0">
+    <div class="row"><div class="avatar" style="width:38px;height:38px;background-image:url(img/jordan.jpg); filter: grayscale(1) brightness(.8)"></div><div class="grow"><div class="t">Jordan</div><div class="muted small">Blocked 2 Dec · reported</div></div><span class="pill sm glass">Unblock</span></div>
+    <div class="row"><div class="avatar" style="width:38px;height:38px;background-image:url(img/tino.jpg); filter: grayscale(1) brightness(.8)"></div><div class="grow"><div class="t">Marcus</div><div class="muted small">Blocked 18 Nov</div></div><span class="pill sm glass">Unblock</span></div>
+    <div class="row"><div class="avatar" style="width:38px;height:38px;background-image:url(img/sam.jpg); filter: grayscale(1) brightness(.8)"></div><div class="grow"><div class="t">Chris</div><div class="muted small">Blocked 3 Nov</div></div><span class="pill sm glass">Unblock</span></div>
+    <div class="row"><div class="ico" style="width:38px;height:38px;border-radius:50%; background: rgba(255,255,255,.06)"><span class="e" style="font-size: 16px">📱</span></div><div class="grow"><div class="t">+263 78 ••• 4410</div><div class="muted small">Blocked by number</div></div><span class="pill sm glass">Unblock</span></div>
+  </div>
+  <div class="muted small" style="text-align:center; padding: 14px 32px 0">Blocked people can't see you, message you or find you on Tonight. They're never told.</div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s51 Pause or delete ================= -->
+<div class="phone" id="s51">
+  <div class="heatglow" style="opacity:.6"></div>
+  <div data-status></div>
+  <div class="top"><div class="glass circle"><svg class="i"><use href="#back"/></svg></div><span style="width:36px"></span></div>
+  <div style="padding: 14px 16px 0">
+    <div class="hl" style="font-size: 21px">Taking a <span class="sar grad-text" style="font-size: 24px">break</span>?</div>
+    <div class="muted" style="margin-top: 6px">Pausing keeps your chats and mutuals. Deleting doesn't.</div>
+  </div>
+  <div style="display:flex; flex-direction:column; gap: 8px; padding: 16px 16px 0">
+    <div style="padding: 2px; border-radius: 20px; background: var(--heat)"><div style="border-radius: 18px; background: #24091F; padding: 12px 14px; display:flex; gap: 12px; align-items:flex-start">
+      <span class="e" style="font-size: 20px">⏸️</span><div style="flex:1"><div class="t" style="font-weight:600">Pause my profile</div><div class="muted small">Hidden from Discover and Tonight. Come back any time.</div></div>
+      <span class="heat" style="width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg class="i sm" style="width:12px;height:12px"><use href="#check"/></svg></span></div></div>
+    <div class="card" style="padding: 12px 14px; display:flex; gap: 12px; align-items:flex-start; border-radius: 20px">
+      <span class="e" style="font-size: 20px">🗑️</span><div style="flex:1"><div style="font-weight:600">Delete account</div><div class="muted small">Profile, photos and chats are wiped. Gone for good after 30 days.</div></div>
+      <span style="width:20px;height:20px;border-radius:50%;border: 1.5px solid rgba(255,255,255,.3);flex-shrink:0"></span></div>
+  </div>
+  <div class="lbl" style="padding: 18px 16px 0">What's up? <span style="font-weight: 400">· optional</span></div>
+  <div class="chips" style="padding: 0 16px"><span class="pill on"><span class="e">😏</span>Met someone</span><span class="pill glass"><span class="e">⏳</span>Too busy</span><span class="pill glass"><span class="e">🔐</span>Privacy</span><span class="pill glass"><span class="e">🥱</span>Not enough people</span><span class="pill glass">Other</span></div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px; display:flex; flex-direction:column; gap: 10px">
+    <div class="btn heat">Pause for now</div>
+    <div class="muted small" style="text-align:center">Your dripp+ keeps running until 22 Jan</div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+
+<!-- ================= s52 House rules ================= -->
+<div class="phone" id="s52">
+  <div class="heatglow"></div>
+  <div data-status></div>
+  <div style="padding: 24px 20px 0">
+    <div class="wordmark">dripp<span class="e" style="font-size:18px">💦</span></div>
+    <div class="hl" style="font-size: 21px; margin-top: 18px">House <span class="sar grad-text" style="font-size: 24px">rules</span></div>
+    <div class="muted" style="margin-top: 6px">Keep it hot, keep it kind. Break these and you're out.</div>
+  </div>
+  <div style="display:flex; flex-direction:column; gap: 8px; padding: 16px 16px 0">
+    <div class="card" style="padding: 11px 14px; display:flex; gap: 12px; align-items:center; border-radius: 18px"><span class="e" style="font-size: 20px">🤝</span><div><div style="font-weight:600">Consent is sexy</div><div class="muted small">Ask, listen, and "maybe" means no</div></div></div>
+    <div class="card" style="padding: 11px 14px; display:flex; gap: 12px; align-items:center; border-radius: 18px"><span class="e" style="font-size: 20px">🍆</span><div><div style="font-weight:600">Ask before you send</div><div class="muted small">No unsolicited explicit pics, ever</div></div></div>
+    <div class="card" style="padding: 11px 14px; display:flex; gap: 12px; align-items:center; border-radius: 18px"><span class="e" style="font-size: 20px">🪞</span><div><div style="font-weight:600">Be the real you</div><div class="muted small">Your photos, your age, your face</div></div></div>
+    <div class="card" style="padding: 11px 14px; display:flex; gap: 12px; align-items:center; border-radius: 18px"><span class="e" style="font-size: 20px">🔞</span><div><div style="font-weight:600">18+ only</div><div class="muted small">Anyone younger gets reported and removed</div></div></div>
+    <div class="card" style="padding: 11px 14px; display:flex; gap: 12px; align-items:center; border-radius: 18px"><span class="e" style="font-size: 20px">🤫</span><div><div style="font-weight:600">What happens here stays here</div><div class="muted small">No sharing screenshots or outing anyone</div></div></div>
+  </div>
+  <div style="position:absolute; left: 16px; right: 16px; bottom: 36px"><div class="btn heat">I'm in <span class="e">😈</span></div></div>
+  <div class="home-ind"></div>
+</div>
+
 <script>
   const t = document.getElementById('statusbar').innerHTML;
   document.querySelectorAll('[data-status]').forEach(el => el.outerHTML = t);
